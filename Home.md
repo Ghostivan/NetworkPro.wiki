@@ -9,7 +9,8 @@
 * **USSF** : Logiciel qui vérifie si l'exécutable est possible en mode silencieux [Lien de téléchargement](http://www.softpedia.com/get/System/Launchers-Shutdown-Tools/Universal-Silent-Switch-Finder.shtml).
 * **GET 32 OR 64 Bits Application** : http://ss64.com/ps/syntax-programs.html
 
-* **Liste des applications installées sur des machines distantes en fonction de la version de l'OS** :+1:
+* **Liste des applications installées sur des machines distantes en fonction de la version de l'OS** : 
+
 Invoke-Command -cn computername1, computername2 -ScriptBlock {Get-ItemProperty HKLM:\SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall\* | select DisplayName, Publisher, InstallDate }
 
 Invoke-Command -cn computername1, computername2 -ScriptBlock {Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\* | select DisplayName, Publisher, InstallDate }
